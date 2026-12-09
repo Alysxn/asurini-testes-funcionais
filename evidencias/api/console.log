@@ -1,0 +1,35 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.7.0 -- /home/claude/scratch/venv2/bin/python
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-6.18.44-fc-v1422-x86_64-with-glibc2.39', 'Packages': {'pytest': '9.1.1', 'pluggy': '1.7.0'}, 'Plugins': {'playwright': '0.10.0', 'html': '4.2.0', 'metadata': '3.1.1'}, 'JAVA_HOME': '/usr/lib/jvm/java-21-openjdk-amd64'}
+rootdir: /home/claude/asurini-testes-funcionais
+configfile: pytest.ini
+plugins: playwright-0.10.0, html-4.2.0, metadata-3.1.1
+collecting ... collected 23 items
+
+tests/api/test_api_crud.py::test_post_cadastrar_candidato_valido_retorna_201 PASSED [  4%]
+tests/api/test_api_crud.py::test_get_listar_candidatos_retorna_200_com_registro_criado PASSED [  8%]
+tests/api/test_api_crud.py::test_get_consultar_candidato_por_id_retorna_200 PASSED [ 13%]
+tests/api/test_api_crud.py::test_put_atualizar_candidato_valido_retorna_204 PASSED [ 17%]
+tests/api/test_api_crud.py::test_delete_excluir_candidato_retorna_200_e_remove PASSED [ 21%]
+tests/api/test_api_erros.py::test_operacao_em_registro_inexistente_retorna_404[GET] PASSED [ 26%]
+tests/api/test_api_erros.py::test_operacao_em_registro_inexistente_retorna_404[PUT] PASSED [ 30%]
+tests/api/test_api_erros.py::test_operacao_em_registro_inexistente_retorna_404[DELETE] PASSED [ 34%]
+tests/api/test_api_erros.py::test_get_com_id_nao_numerico_retorna_400 PASSED [ 39%]
+tests/api/test_api_erros.py::test_post_com_idade_nao_numerica_retorna_400_e_nao_cria PASSED [ 43%]
+tests/api/test_api_erros.py::test_post_sem_corpo_retorna_400 PASSED      [ 47%]
+tests/api/test_api_erros.py::test_post_com_content_type_nao_suportado_retorna_415 PASSED [ 52%]
+tests/api/test_api_erros.py::test_put_com_dados_invalidos_retorna_400_e_preserva_registro PASSED [ 56%]
+tests/api/test_api_limites.py::test_full_name_com_1_caractere_limite_inferior_e_aceito PASSED [ 60%]
+tests/api/test_api_limites.py::test_valor_no_limite_superior_e_aceito[fullName-100] PASSED [ 65%]
+tests/api/test_api_limites.py::test_valor_no_limite_superior_e_aceito[mobile-16] PASSED [ 69%]
+tests/api/test_api_limites.py::test_valor_no_limite_superior_e_aceito[bloodGroup-3] PASSED [ 73%]
+tests/api/test_api_limites.py::test_valor_acima_do_limite_superior_e_rejeitado_com_400[fullName-101] XFAIL [ 78%]
+tests/api/test_api_limites.py::test_valor_acima_do_limite_superior_e_rejeitado_com_400[mobile-17] XFAIL [ 82%]
+tests/api/test_api_limites.py::test_valor_acima_do_limite_superior_e_rejeitado_com_400[bloodGroup-4] XFAIL [ 86%]
+tests/api/test_api_limites.py::test_campo_obrigatorio_vazio_e_rejeitado_pela_api[fullName] XFAIL [ 91%]
+tests/api/test_api_limites.py::test_campo_obrigatorio_vazio_e_rejeitado_pela_api[mobile] XFAIL [ 95%]
+tests/api/test_api_limites.py::test_campo_obrigatorio_vazio_e_rejeitado_pela_api[bloodGroup] XFAIL [100%]
+
+- generated xml file: /home/claude/asurini-testes-funcionais/reports/api/junit.xml -
+- Generated html report: file:///home/claude/asurini-testes-funcionais/reports/api/relatorio.html -
+======================== 17 passed, 6 xfailed in 0.21s =========================

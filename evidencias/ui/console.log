@@ -1,0 +1,32 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.7.0 -- /home/claude/scratch/venv2/bin/python
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-6.18.44-fc-v1422-x86_64-with-glibc2.39', 'Packages': {'pytest': '9.1.1', 'pluggy': '1.7.0'}, 'Plugins': {'playwright': '0.10.0', 'html': '4.2.0', 'metadata': '3.1.1'}, 'JAVA_HOME': '/usr/lib/jvm/java-21-openjdk-amd64'}
+rootdir: /home/claude/asurini-testes-funcionais
+configfile: pytest.ini
+plugins: playwright-0.10.0, html-4.2.0, metadata-3.1.1
+collecting ... collected 20 items
+
+tests/ui/test_ui_cadastro.py::test_cadastro_valido_aparece_na_tabela_e_e_persistido[chromium] PASSED [  5%]
+tests/ui/test_ui_cadastro.py::test_cadastro_com_menor_entrada_valida_e_aceito[chromium] PASSED [ 10%]
+tests/ui/test_ui_cadastro.py::test_cadastro_com_campo_obrigatorio_vazio_e_bloqueado[chromium-fullName] PASSED [ 15%]
+tests/ui/test_ui_cadastro.py::test_cadastro_com_campo_obrigatorio_vazio_e_bloqueado[chromium-mobile] PASSED [ 20%]
+tests/ui/test_ui_cadastro.py::test_cadastro_com_campo_obrigatorio_vazio_e_bloqueado[chromium-bloodGroup] PASSED [ 25%]
+tests/ui/test_ui_cadastro.py::test_formulario_totalmente_vazio_exibe_todas_as_validacoes[chromium] PASSED [ 30%]
+tests/ui/test_ui_cadastro.py::test_cadastro_com_email_em_formato_invalido_e_bloqueado[chromium-email-sem-arroba] PASSED [ 35%]
+tests/ui/test_ui_cadastro.py::test_cadastro_com_email_em_formato_invalido_e_bloqueado[chromium-@dominio.com] PASSED [ 40%]
+tests/ui/test_ui_cadastro.py::test_cadastro_com_email_em_formato_invalido_e_bloqueado[chromium-fulano@] PASSED [ 45%]
+tests/ui/test_ui_cadastro.py::test_cadastro_com_idade_nao_numerica_exibe_validacao[chromium] XFAIL [ 50%]
+tests/ui/test_ui_edicao.py::test_clicar_em_editar_carrega_dados_no_formulario[chromium] PASSED [ 55%]
+tests/ui/test_ui_edicao.py::test_edicao_valida_atualiza_tabela_e_persiste[chromium] PASSED [ 60%]
+tests/ui/test_ui_edicao.py::test_edicao_com_campo_obrigatorio_apagado_e_bloqueada[chromium] PASSED [ 65%]
+tests/ui/test_ui_edicao.py::test_clicar_na_borda_do_botao_editar_tambem_abre_edicao[chromium] XFAIL [ 70%]
+tests/ui/test_ui_edicao.py::test_reset_cancela_edicao_sem_alterar_registro[chromium] PASSED [ 75%]
+tests/ui/test_ui_exclusao.py::test_exclusao_confirmada_remove_da_tabela_e_do_banco[chromium] PASSED [ 80%]
+tests/ui/test_ui_exclusao.py::test_exclusao_cancelada_mantem_registro[chromium] PASSED [ 85%]
+tests/ui/test_ui_stubs.py::test_listagem_renderiza_dados_vindos_da_api_stub[chromium] PASSED [ 90%]
+tests/ui/test_ui_stubs.py::test_falha_500_no_cadastro_nao_exibe_sucesso_nem_insere_linha[chromium] PASSED [ 95%]
+tests/ui/test_ui_stubs.py::test_falha_500_no_cadastro_informa_erro_ao_usuario[chromium] XFAIL [100%]
+
+- generated xml file: /home/claude/asurini-testes-funcionais/reports/ui/junit.xml -
+- Generated html report: file:///home/claude/asurini-testes-funcionais/reports/ui/relatorio.html -
+======================== 17 passed, 3 xfailed in 36.91s ========================
